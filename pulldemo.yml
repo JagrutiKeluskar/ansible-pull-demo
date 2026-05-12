@@ -1,0 +1,9 @@
+---
+- name: Hello World Pull Model Playbook
+  hosts: local
+  gather_facts: no
+
+  tasks:
+    - name: Print Hello World Message
+      debug:
+        msg: "Hello World"
